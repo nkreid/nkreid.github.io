@@ -6,6 +6,15 @@ permalink: /landmark/splenectomy/
 
 > **Two very different operations under one name.** The elective splenectomy (ITP, hereditary spherocytosis, lymphoma staging) is a controlled, laparoscopic-first case built around early hilar control. The **trauma splenectomy** is a damage-control decision point — most blunt splenic injuries never see the OR at all, so knowing when nonoperative management fails is as important as the operative steps. See [Trauma topic review](/landmark/topic-review/trauma/) and [Exploratory Laparotomy for Trauma](/landmark/exploratory-laparotomy-trauma/) for the surrounding trauma-survey context.
 
+<div style="border:1px solid #97D3CD;background:#E4F2EA;border-radius:10px;padding:14px 18px;margin:1.25rem 0;">
+  <div style="font-family:'Manrope',sans-serif;font-weight:700;color:#0C2C47;margin-bottom:6px;"><i class="fa-solid fa-book-open"></i> Suggested Reading — VUMC Global Surgical Atlas</div>
+  <div>Free, step-level chapter with intra-operative photos:</div>
+  <ul style="margin:6px 0 0 1.25rem;">
+    <li><a href="https://www.vumc.org/global-surgical-atlas/sites/default/files/public_files/PDF/Elective%20splenectomy.pdf" target="_blank" rel="noopener" style="font-weight:600;">Elective Splenectomy</a></li>
+  </ul>
+  <div style="margin-top:6px;">CC BY-SA 3.0.</div>
+</div>
+
 ## Procedure Snapshot
 - **Indication:** ITP refractory to medical therapy, hereditary spherocytosis, lymphoma/myeloproliferative staging, splenic abscess or cyst — and **trauma** (blunt or penetrating splenic injury failing nonoperative management or presenting unstable).
 - **Expected duration:** ~1–2 hr laparoscopic/robotic elective; trauma splenectomy is as fast as hemostasis allows (minutes, in extremis).

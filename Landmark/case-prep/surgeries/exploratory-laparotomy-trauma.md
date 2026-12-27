@@ -6,6 +6,17 @@ permalink: /landmark/exploratory-laparotomy-trauma/
 
 > **The trauma "ex-lap"** — four-quadrant packing for hemorrhage control, then a systematic top-to-bottom exploration of every retroperitoneal zone and viscus. The whole point is deciding, in real time, whether this patient gets a **definitive repair** or a **damage-control** operation. See [Trauma topic review](/landmark/topic-review/trauma/) for the ABCDE primary survey and shock/resuscitation background, and [Splenectomy](/landmark/splenectomy/) for the trauma splenectomy decision tree.
 
+<div style="border:1px solid #97D3CD;background:#E4F2EA;border-radius:10px;padding:14px 18px;margin:1.25rem 0;">
+  <div style="font-family:'Manrope',sans-serif;font-weight:700;color:#0C2C47;margin-bottom:6px;"><i class="fa-solid fa-book-open"></i> Suggested Reading — VUMC Global Surgical Atlas</div>
+  <div>Free, step-level chapters with intra-operative photos:</div>
+  <ul style="margin:6px 0 0 1.25rem;">
+    <li><a href="https://www.vumc.org/global-surgical-atlas/sites/default/files/public_files/PDF/Trauma-Laparotomy.pdf" target="_blank" rel="noopener" style="font-weight:600;">Trauma Laparotomy</a></li>
+    <li><a href="https://www.vumc.org/global-surgical-atlas/sites/default/files/public_files/PDF/Approach%20to%20Penetrating%20Abdominal%20Trauma.pdf" target="_blank" rel="noopener" style="font-weight:600;">Approach to Penetrating Abdominal Trauma</a></li>
+    <li><a href="https://www.vumc.org/global-surgical-atlas/sites/default/files/public_files/PDF/Temporary%20Abdominal%20Closure%20(SD%20Revisions).pdf" target="_blank" rel="noopener" style="font-weight:600;">Temporary Abdominal Closure</a></li>
+  </ul>
+  <div style="margin-top:6px;">CC BY-SA 3.0.</div>
+</div>
+
 ## Procedure Snapshot
 - **Indication/urgency:** Hemodynamic instability or peritonitis after blunt or penetrating trauma; positive FAST/DPL with instability.  
 - **Expected duration:** Variable — 45 min (damage control) to several hours (definitive).  

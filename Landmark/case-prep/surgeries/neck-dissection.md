@@ -5,6 +5,16 @@ permalink: /landmark/neck-dissection/
 pdf: /assets/pdfs/neck_dissection.pdf
 ---
 
+<div style="border:1px solid #97D3CD;background:#E4F2EA;border-radius:10px;padding:14px 18px;margin:1.25rem 0;">
+  <div style="font-family:'Manrope',sans-serif;font-weight:700;color:#0C2C47;margin-bottom:6px;"><i class="fa-solid fa-book-open"></i> Suggested Reading — Open Atlases</div>
+  <div>Two free, step-level atlases with intra-operative photos:</div>
+  <ul style="margin:6px 0 0 1.25rem;">
+    <li><a href="https://openbooks.uct.ac.za/uct/catalog/book/1" target="_blank" rel="noopener" style="font-weight:600;">Open Access Atlas of Otolaryngology, Head &amp; Neck Operative Surgery (Vula, UCT)</a> — <em>Selective Neck Dissection</em>, <em>Modified &amp; Radical Neck Dissection</em>, and <em>Neck Dissection using the Fascial Plane Technique</em> chapters (Fagan and colleagues).</li>
+    <li><a href="https://www.vumc.org/global-surgical-atlas/sites/default/files/public_files/PDF/Central%20Neck%20Dissection.pdf" target="_blank" rel="noopener" style="font-weight:600;">VUMC: Central Neck Dissection</a></li>
+  </ul>
+  <div style="margin-top:6px;">Vula atlas: CC BY-NC 3.0. VUMC Global Surgical Atlas: CC BY-SA 3.0.</div>
+</div>
+
 ## Procedure Snapshot
 - **Indication:** Elective neck dissection when occult metastasis risk >15–20%, or for limited nodal disease.¹  
 - **Expected duration:** 2–4 hours depending on levels included.¹  
