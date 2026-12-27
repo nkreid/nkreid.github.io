@@ -382,7 +382,7 @@ Standardized from the Springer *Operative Dictations* chapter; the Step Workflow
 6. Heald RJ, Husband EM, Ryall RDH. *The mesorectum in rectal cancer surgery — the clue to pelvic recurrence?* **Br J Surg.** 1982; 69(10): 613–616.
 7. Yasuda K, Kawai K, Ishihara S, et al. *High tie vs low tie in rectal cancer surgery: a meta-analysis.* **Ann Coloproctol.** 2021; 37(6): 380–390.
 8. NCCN Clinical Practice Guidelines in Oncology — Rectal Cancer. Current version, NCCN.org.
-9. McDermott FD, Heeney A, Kelly ME, et al. *Systematic review of anastomotic leak rates following low anterior resection for rectal cancer.* **Br J Surg.** 2015; 102(5): 462–479.
+9. McDermott FD, Heeney A, Kelly ME, et al. *Systematic review of preoperative, intraoperative and postoperative risk factors for colorectal anastomotic leaks.* **Br J Surg.** 2015; 102(5): 462–479.
 10. Hüser N, Michalski CW, Erkan M, et al. *Systematic review and meta-analysis of the role of defunctioning stoma in low rectal cancer surgery.* **Ann Surg.** 2008; 248(1): 52–60.
 11. Emmertsen KJ, Laurberg S. *Low anterior resection syndrome score: development and validation of a symptom-based scoring system for bowel dysfunction after low anterior resection for rectal cancer.* **Ann Surg.** 2012; 255(5): 922–928.
 12. Jayne D, Pigazzi A, Marshall H, et al. *Effect of robotic-assisted vs conventional laparoscopic surgery on risk of conversion to open laparotomy among patients undergoing resection for rectal cancer (ROLARR).* **JAMA.** 2017; 318(16): 1569–1580.
