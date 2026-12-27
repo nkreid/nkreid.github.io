@@ -97,7 +97,7 @@ Stop before you enter a zone of significant risk (SAGES strategy 5). Recognize t
 - **Call for help first.** A second surgeon is a safety strategy, not a weakness (SAGES strategy 6).
 - **Subtotal fenestrating cholecystectomy:**⁵
   - Open the gallbladder at the fundus or body, remove all stones (check Hartmann's pouch), and **excise the free anterior wall and as much of the walls as is safe**. The back wall may stay on the liver; cauterize its mucosa.
-  - Leave **no remnant gallbladder lumen**. If you can see the cystic duct opening from inside, close it with a purse-string or figure-of-eight suture. Leave a drain.
+  - **Leave the infundibular remnant open.** Do not close it or dissect further into the hostile triangle. If the cystic duct opening is easy to see from inside, you may close that opening alone with a purse-string or figure-of-eight suture. Leave a drain.
   - Main downside: **bile leak** / fistula (often closes on its own or with ERCP). Lower risk of a remnant gallbladder.
 - **Subtotal reconstituting cholecystectomy:**⁵
   - Same opening and stone removal, then **close the lower remnant** (suture or stapler) to create a small closed "gallbladder."
